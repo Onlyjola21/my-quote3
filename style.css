@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url(./assets/images/house.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container {
+  width: 35rem;
+  height: 25rem;
+}
+
+h1 {
+  background-color: black;
+  width: 80%;
+  margin: 20px auto;
+  padding: 0.4rem;
+  font-family: "Roboto", sans-serif;
+  font-size: 2.3rem;
+  border: 0.13rem solid white;
+  border-radius: 0.4rem;
+}
+
+.main-content {
+  background-color: white;
+  color: black;
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+span {
+  font-size: 1.4rem;
+  line-height: 1.9rem;
+  font-family: "Outfit", sans-serif;
+}
+
+.author {
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+  color: rgb(38, 170, 95);
+  text-transform: uppercase;
+}
+
+button {
+  font-size: 1.2rem;
+  margin-top: 1.3rem;
+  background-color: red;
+  border: 0;
+  padding: 0.6rem 1rem;
+  color: white;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+button:active {
+  background-color: rgb(243, 231, 216);
+}
+
+@media screen and (min-width: 320px) and (max-width: 450px) {
+  .container {
+    width: 22rem;
+    height: 18rem;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  span {
+    font-size: 1.15rem;
+  }
+
+  .author {
+    font-size: 1.15rem;
+  }
+
+  button {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (min-width: 451px) and (max-width: 650px) {
+  .container {
+    width: 27rem;
+    height: 20rem;
+  }
+
+  h1 {
+    font-size: 1.95rem;
+  }
+
+  span {
+    font-size: 1.27rem;
+  }
+
+  .author {
+    font-size: 1.27rem;
+  }
+
+  button {
+    font-size: 1.06rem;
+  }
+}
+
+@media screen and (min-width: 651px) and (max-width: 915px) {
+  .container {
+    width: 31rem;
+    height: 18rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  span {
+    font-size: 1.32rem;
+  }
+
+  .author {
+    font-size: 1.32rem;
+  }
+
+  button {
+    font-size: 1.2rem;
+  }
+}
